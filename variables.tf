@@ -1,0 +1,10 @@
+variable "aws_region" {}
+variable "vpc_cidr" {}
+variable "vpc_name" {}
+variable "key-name" {}
+variable "azs" {}
+variable "public_subnet_cidr" {}
+variable "Main_Routing_Table" {}
+variable "environment" {}
+variable "inbound_rules" {}
+variable "amis" {}
